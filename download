@@ -1,0 +1,15 @@
+# secrets
+.anthropic_api_key
+*sync_config.json
+.env
+# real data / runtime
+*.db
+!sample_data/demo.db
+data/
+backups/
+photos/
+reports/
+__pycache__/
+*.pyc
+.vscode/
+desktop.ini

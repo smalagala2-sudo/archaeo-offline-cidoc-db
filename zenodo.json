@@ -1,0 +1,9 @@
+{
+  "title": "archaeo-offline-cidoc-db: Open-Source, Offline-First, CIDOC-CRM Aligned Software Architecture for High-Volume Archaeological Collections",
+  "upload_type": "software",
+  "description": "Offline-first desktop application (Python, Tkinter, SQLite) for registering and managing high-volume archaeological artifact collections, with CIDOC-CRM (ISO 21127) JSON/XML export. Only synthetic demonstration data is included.",
+  "creators": [{"name": "Malagala, Sameera", "affiliation": "Anuradhapura Project, Central Cultural Fund, Sri Lanka"}],
+  "license": "MIT",
+  "keywords": ["archaeology", "CIDOC-CRM", "offline-first", "heritage data management", "Sri Lanka"],
+  "access_right": "open"
+}

@@ -1,0 +1,12 @@
+bcrypt
+pillow
+qrcode
+openpyxl
+reportlab
+matplotlib
+numpy
+scipy
+python-docx
+python-pptx
+tkcalendar
+anthropic

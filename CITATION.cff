@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "archaeo-offline-cidoc-db: Open-Source, Offline-First, CIDOC-CRM Aligned Software Architecture for High-Volume Archaeological Collections"
+version: 1.0.0
+date-released: 2026-11-27
+license: MIT
+authors:
+  - family-names: Malagala
+    given-names: Sameera
+    affiliation: "Anuradhapura Project, Central Cultural Fund, Sri Lanka"
+    # orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"
+repository-code: "https://github.com/smalagala2-sudo/archaeo-offline-cidoc-db"
+keywords:
+  - archaeology
+  - CIDOC-CRM
+  - offline-first
+  - heritage data management
+  - Sri Lanka
